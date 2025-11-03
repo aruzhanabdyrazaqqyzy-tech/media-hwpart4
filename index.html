@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body{
+        background-color:hsl(234, 29%, 20%);
+        font-family: Arial, Helvetica, sans-serif;
+        display:flex;
+        justify-content: center;
+    }
+    .container{
+        display: flex;
+        margin-top:100px;
+        background-color: white;
+        width: 800px;
+        height: 500px;
+        border-radius: 25px;
+    }
+    .text{
+        margin-top: 40px;
+        margin-left: 50px;
+        width: 350px;
+    }
+    .text h1{
+        font-size: 40px;
+    }
+    .text p{
+        line-height: 22px;
+        margin-bottom:20px;
+    }
+    .checkbox{
+        display: flex;
+        margin-top: -20px;
+
+    }
+    .checkbox img{
+        margin-right: 20px;
+    }
+    p{
+        font-size: 15px ;
+    }
+    input{
+        width: 325px;
+        height: 40px;
+        padding-left: 20px;
+        border-radius: 10px;
+        margin-top: -25px;
+    }
+    .email{
+        font-size:10px ;
+        font-weight: bold;
+    }
+    button{
+        width: 350px;
+        height: 50px;
+        border-radius: 10px;
+        margin-top: 20px;
+        background-color:hsl(234, 29%, 20%);
+        color: white;
+        cursor: pointer ;
+    }
+    .images{
+        height: 450px;
+        margin-top: 25px;
+        margin-left:50px;
+    }
+    @media (max-width:500px) {
+        .container{
+            flex-direction: column;
+            width: 450px;
+            height: 1000px;
+            justify-content: center;
+            align-items: center;
+            
+        }
+        .images{
+            width: 90%;
+        }
+        
+    }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="text">
+            <h1>Stay Updated!</h1>
+            <p>Join 60,000+ product manages receiving monthly updates on:</p>
+            <div class="checkbox">
+                <img src="assets/images/icon-list.svg">
+            <p>Product discovery and building what matters</p>
+            </div>
+             <div class="checkbox">
+                <img src="assets/images/icon-list.svg">
+            <p>Measuring to ensure updates are a success</p>
+            </div>
+             <div class="checkbox">
+                <img src="assets/images/icon-list.svg">
+            <p>And much more!</p>
+            </div>
+        <p class="Email">Email address</p>
+        <input type="email" placeholder="email@company" required>
+
+        <button><strong>Subscribe to monthly newsletter</strong></button>
+
+         </div>
+        <img class="images" src="assets/images/illustration-sign-up-desktop.svg">
+    </div>
+</body>
+</html>
